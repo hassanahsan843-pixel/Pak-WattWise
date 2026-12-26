@@ -27,3 +27,16 @@ data/raw/kaggle/
 # Local tooling
 node_modules/
 .claude/
+
+# WattWise Pakistan: private and large files (never commit)
+.env
+.env.*
+!.env.example
+data/private/
+data/raw/rewdp/
+data/raw/precon/
+data/raw/rddcp/
+data/reference/official/*
+!data/reference/official/SOURCES.csv
+*.db
+*.sqlite3

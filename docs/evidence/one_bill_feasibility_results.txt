@@ -1,0 +1,13 @@
+houses 59 house-months 465 median units 457
+src                              no_history history_naive(last month) history_model
+MdAPE                                   42%                       23%           18%
++25% units                        8% [3-14]                10% [7-12]   17% [13-22]
++50% units                       14% [8-22]               16% [13-19]   38% [33-44]
+x2 units                        26% [17-35]               40% [37-43]   77% [71-82]
+x3 units                        51% [42-61]               82% [78-85]   96% [94-98]
+-50% units                      22% [14-30]               46% [42-49]   67% [62-72]
+-80% units                      74% [66-82]               97% [95-98]  99% [98-100]
+night +0.3kW all month (45kWh)    6% [2-11]                 8% [5-11]    13% [9-18]
+night +1kW, 10 nights (50kWh)     6% [2-10]                 8% [6-12]    14% [9-18]
+5 one-hour 3kW spikes (15kWh)     5% [2-10]                  6% [4-8]     8% [6-10]
+hourly n 452 night all-month 8% night 10 27% spikes 20%
